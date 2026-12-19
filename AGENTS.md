@@ -9,7 +9,7 @@ Control-center portal for the DCYFR product ecosystem. Production URL is https:/
 - Next.js `^16.4.3` (App Router) with React `^19.0.0`, TypeScript `^6`
 - Tailwind CSS `^4.3.3` through `@tailwindcss/postcss`; there is no Tailwind config file
 - shadcn (`new-york` style) with the `@dcyfr-labs` registry (`https://registry.dcyfr.ai/r/{name}.json`, see `components.json`)
-- `@sentry/nextjs` `^10`, `@vercel/analytics`, `@vercel/speed-insights`, `next-themes`
+- `@sentry/nextjs` `^11`, `@vercel/analytics`, `@vercel/speed-insights`, `next-themes`
 - Playwright `^1.49.0`; ESLint `^10` flat config (`eslint.config.mjs`)
 
 ## Directory map
