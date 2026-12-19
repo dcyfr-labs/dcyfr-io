@@ -13,7 +13,7 @@ Sentry.init({
     Sentry.replayIntegration({ maskAllText: true, blockAllMedia: true }),
   ],
   dataCollection: sentryDataCollection,
-  // v11 turns this on by default; off keeps messages without a stack trace, as in v10.
+  // The SDK default is on; off keeps plain messages without a stack trace.
   attachStacktrace: false,
   debug: false,
 });

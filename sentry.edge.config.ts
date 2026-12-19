@@ -6,7 +6,7 @@ Sentry.init({
   environment: process.env.VERCEL_ENV ?? 'development',
   tracesSampleRate: process.env.VERCEL_ENV === 'production' ? 0.1 : 1.0,
   dataCollection: sentryDataCollection,
-  // v11 turns this on by default; off keeps messages without a stack trace, as in v10.
+  // The SDK default is on; off keeps plain messages without a stack trace.
   attachStacktrace: false,
   debug: false,
 });
